@@ -1,0 +1,10 @@
+# The notebook ran on Google Cloud Dataproc (image 2.3, Spark 3.5.3, PySpark kernel), Dec 2026.
+# pyspark is pinned to the version printed by the notebook's setup cell; the others are
+# minimum versions known to work with the APIs used (for example HistGradientBoostingClassifier
+# with categorical_features="from_dtype", which needs scikit-learn 1.4 or later).
+pyspark==3.5.3
+scikit-learn>=1.4
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+pyarrow>=15.0

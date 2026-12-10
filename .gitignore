@@ -1,0 +1,17 @@
+# Alibaba trace data and anything derived from it (not stored in this repository)
+data/
+raw/
+clean/
+outputs/
+*.parquet
+*.zip
+*.csv
+
+# Notebook and Python clutter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
