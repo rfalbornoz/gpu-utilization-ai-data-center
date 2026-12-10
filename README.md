@@ -2,10 +2,7 @@
 
 A big-data analysis of Alibaba's public GPU cluster trace that asks a capacity-planning question: should an AI data center buy more GPUs, or first recover capacity it already has? Using PySpark on Google Cloud Dataproc, the team processed 535 million rows (27.4 GB) from two seven-day windows six months apart and reduced them to 39.4 million GPU pod-hours. The cluster grew 38% and went from 89% to 95% allocated, yet the GPUs held by generative-AI workloads are lightly used: online inference runs at 10-14% utilization, offline inference at 29-38% and training at 38-42%. About 81% of installed GPU capacity is not busy, worth roughly $1.9 billion a year at rental-equivalent prices. A consolidation model shows that 31-58% of the measurable GPUs could be freed (about $575 million to $1.1 billion a year), and a stress test shows that the estimate stays positive under every single adverse assumption tested.
 
-**Course:** QST843 Big Data Analytics for Business (MSBA, Fall 2026)
-**Instructor:** Professor Mohammad Soltaniehha
-**Section / Team:** Team 2 (QST2)
-**Institution:** Boston University, Questrom School of Business
+MSBA course project, Boston University Questrom School of Business (QST843 Big Data Analytics for Business, Fall 2026)
 
 ## Team Members
 
@@ -137,7 +134,7 @@ The notebook follows the order in which a capacity planner would ask the questio
 
 ## My Contribution
 
-As project manager of Team 2, my specific contributions to this project were:
+As project manager of the team, my specific contributions to this project were:
 
 - **Project management and infrastructure**: coordinated the five-member team across the proposal, team-assignment and final phases, owned the team's Google Cloud project, storage bucket and Dataproc cluster, and ran the final end-to-end execution of the notebook.
 - **Scheduling analysis (Question 5)**: compared scheduling delay by priority class and request size, and designed the follow-up by GPU model that tested, and rejected, the hypothesis that the long waits of single-GPU high-priority pods come from one scarce GPU model.
